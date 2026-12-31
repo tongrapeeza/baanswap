@@ -27,7 +27,9 @@ npm run preview   # เปิดดู production build (http://localhost:4173/h
 npm run deploy    # build แล้ว push ไฟล์ใน dist ไปยัง branch gh-pages
 ```
 
-บน GitHub ให้ตั้งค่า **Settings → Pages → Build and deployment → Deploy from a branch → `gh-pages` / `(root)`** ครั้งแรกครั้งเดียว หลังจากนั้นรัน `npm run deploy` เพื่ออัปเดตเว็บได้ทันที (สามารถกำหนด base อื่นได้ผ่าน `BASE_PATH=/`)
+บน GitHub Pages ของ repository นี้ตั้งค่า **Settings → Pages → Build and deployment → Deploy from a branch → `gh-pages` / `(root)`** ไว้เรียบร้อยแล้ว หลังจากแก้ไขโค้ดให้รัน `npm run deploy` เพื่ออัปเดตเว็บ (สามารถกำหนด base อื่นได้ผ่าน `BASE_PATH=/`)
+
+สถานะปัจจุบัน: `main` เก็บซอร์สโค้ด, `gh-pages` เก็บไฟล์เว็บที่ build แล้ว และเว็บออนไลน์ที่ <https://tongrapeeza.github.io/houseex/>
 
 ## ฟีเจอร์หลัก
 
