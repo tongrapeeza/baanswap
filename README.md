@@ -1,4 +1,4 @@
-# LivingInsider — เว็บไซต์ซื้อ ขาย เช่า แลกเปลี่ยนบ้าน
+# BaanSwap — เว็บไซต์ซื้อ ขาย เช่า แลกเปลี่ยนบ้าน
 
 เว็บไซต์อสังหาริมทรัพย์ครบวงจรที่สร้างจากภาพอ้างอิงทั้ง 2 ภาพ (หน้าหลัก และหน้ารายละเอียดประกาศ) ด้วย **React + TypeScript + Vite** โดยไม่ใช้ UI framework ภายนอก ปรับแต่งดีไซน์ทั้งหมดด้วย CSS เอง รองรับการแสดงผลบนมือถือ แท็บเล็ต และเดสก์ท็อป
 
@@ -13,15 +13,15 @@ npm run dev
 
 ```bash
 npm run build     # ตรวจสอบ TypeScript และ build ไฟล์สำหรับ production ไปที่ dist/
-npm run preview   # เปิดดู production build (http://localhost:4173/houseex/)
+npm run preview   # เปิดดู production build (http://localhost:4173/baanswap/)
 ```
 
 ## เผยแพร่บน GitHub Pages
 
-- Repository: <https://github.com/tongrapeeza/houseex>
-- เว็บไซต์: <https://tongrapeeza.github.io/houseex/>
+- Repository: <https://github.com/tongrapeeza/baanswap>
+- เว็บไซต์: <https://tongrapeeza.github.io/baanswap/>
 
-โปรเจกต์ตั้งค่า `base` ของ Vite เป็น `/houseex/` สำหรับ production (โหมด dev ใช้ `/`) และมี `scripts/postbuild.mjs` สร้าง `404.html` กับ `.nojekyll` เพื่อรองรับการเปิด URL ตรง เช่น `/houseex/property/1` บน GitHub Pages
+โปรเจกต์ตั้งค่า `base` ของ Vite เป็น `/baanswap/` สำหรับ production (โหมด dev ใช้ `/`) และมี `scripts/postbuild.mjs` สร้าง `404.html` กับ `.nojekyll` เพื่อรองรับการเปิด URL ตรง เช่น `/baanswap/property/1` บน GitHub Pages
 
 ```bash
 npm run deploy    # build แล้ว push ไฟล์ใน dist ไปยัง branch gh-pages
@@ -29,7 +29,7 @@ npm run deploy    # build แล้ว push ไฟล์ใน dist ไปยั
 
 บน GitHub Pages ของ repository นี้ตั้งค่า **Settings → Pages → Build and deployment → Deploy from a branch → `gh-pages` / `(root)`** ไว้เรียบร้อยแล้ว หลังจากแก้ไขโค้ดให้รัน `npm run deploy` เพื่ออัปเดตเว็บ (สามารถกำหนด base อื่นได้ผ่าน `BASE_PATH=/`)
 
-สถานะปัจจุบัน: `main` เก็บซอร์สโค้ด, `gh-pages` เก็บไฟล์เว็บที่ build แล้ว และเว็บออนไลน์ที่ <https://tongrapeeza.github.io/houseex/>
+สถานะปัจจุบัน: `main` เก็บซอร์สโค้ด, `gh-pages` เก็บไฟล์เว็บที่ build แล้ว และเว็บออนไลน์ที่ <https://tongrapeeza.github.io/baanswap/>
 
 ## ฟีเจอร์หลัก
 
@@ -84,7 +84,7 @@ npm run test:e2e
 ค่าเริ่มต้นสคริปต์จะใช้ Chrome ที่ `C:/Program Files/Google/Chrome/Application/chrome.exe` และ base URL `http://localhost:5173` สามารถกำหนดเองได้ผ่าน environment variables:
 
 ```bash
-CHROME_PATH="..." E2E_BASE_URL="http://localhost:4173/houseex/" npm run test:e2e
+CHROME_PATH="..." E2E_BASE_URL="http://localhost:4173/baanswap/" npm run test:e2e
 ```
 
 ## หมายเหตุ

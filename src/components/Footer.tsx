@@ -64,7 +64,7 @@ export function Footer() {
             </p>
             <div className="footer-contact">
               <span><Phone size={15} /> 02-123-4567</span>
-              <span><Mail size={15} /> support@livinginsider.co.th</span>
+              <span><Mail size={15} /> support@baanswap.co.th</span>
               <span><MapPin size={15} /> อาคารสิงห์ ทาวเวอร์ ชั้น 18 ถ.สุขุมวิท 24 กรุงเทพฯ</span>
             </div>
             <div className="social-row">
@@ -94,7 +94,7 @@ export function Footer() {
             <span className="footer-app-icon"><Smartphone size={20} /></span>
             <div>
               <strong>ค้นหาบ้านที่ใช่ได้ทุกที่ ทุกเวลา</strong>
-              <span>ดาวน์โหลดแอป LivingInsider รับแจ้งเตือนประกาศใหม่ก่อนใคร</span>
+              <span>ดาวน์โหลดแอป BaanSwap รับแจ้งเตือนประกาศใหม่ก่อนใคร</span>
             </div>
           </div>
           <div className="store-buttons">
@@ -110,12 +110,12 @@ export function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 LivingInsider Co., Ltd. สงวนลิขสิทธิ์ทั้งหมด</span>
+          <span>© 2026 BaanSwap Co., Ltd. สงวนลิขสิทธิ์ทั้งหมด</span>
           <div className="footer-legal">
             <a href="#terms" onClick={(e) => e.preventDefault()}>ข้อกำหนดการใช้งาน</a>
             <a href="#privacy" onClick={(e) => e.preventDefault()}>นโยบายความเป็นส่วนตัว</a>
             <a href="#cookies" onClick={(e) => e.preventDefault()}>นโยบายคุกกี้</a>
-            <span className="footer-safe"><ShieldCheck size={15} /> ประกาศปลอดภัย การันตีโดย LivingInsider</span>
+            <span className="footer-safe"><ShieldCheck size={15} /> ประกาศปลอดภัย การันตีโดย BaanSwap</span>
           </div>
         </div>
       </div>

@@ -111,8 +111,8 @@ export function PropertyPage() {
   }, [id, price])
 
   useEffect(() => {
-    if (property) document.title = `${property.title} | LivingInsider`
-    return () => { document.title = 'LivingInsider | ซื้อ ขาย เช่าอสังหาริมทรัพย์ครบวงจร' }
+    if (property) document.title = `${property.title} | BaanSwap`
+    return () => { document.title = 'BaanSwap | ซื้อ ขาย เช่าอสังหาริมทรัพย์ครบวงจร' }
   }, [property])
 
   useEffect(() => {
@@ -496,7 +496,7 @@ export function PropertyPage() {
 
             <div className="pd-back-wrap">
               <button type="button" className="btn btn-outline" onClick={() => navigate(-1)}><ArrowLeft size={16} /> ย้อนกลับ</button>
-              <span>ประกาศนี้อยู่ระหว่างการดูแลโดย LivingInsider Trust & Safety</span>
+              <span>ประกาศนี้อยู่ระหว่างการดูแลโดย BaanSwap Trust & Safety</span>
             </div>
           </main>
 
@@ -565,7 +565,7 @@ export function PropertyPage() {
               <Link to={`/search?agent=${agent.id}`} className="agent-all-link">
                 ดูประกาศทั้งหมดของ {agent.name} <ChevronRight size={16} />
               </Link>
-              <div className="agent-safe"><ShieldCheck size={15} /> ประกาศนี้ได้รับการตรวจสอบจาก LivingInsider</div>
+              <div className="agent-safe"><ShieldCheck size={15} /> ประกาศนี้ได้รับการตรวจสอบจาก BaanSwap</div>
             </div>
 
             <div className="pd-card aside-tip">

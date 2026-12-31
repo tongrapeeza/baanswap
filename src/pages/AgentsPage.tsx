@@ -41,7 +41,7 @@ export function AgentsPage() {
           </nav>
           <div className="listing-hero-row">
             <div>
-              <span className="eyebrow"><Sparkles size={13} /> LivingInsider Agent Finder</span>
+              <span className="eyebrow"><Sparkles size={13} /> BaanSwap Agent Finder</span>
               <h1>ค้นหาเอเจนต์มืออาชีพ<br />ในทำเลที่คุณต้องการ</h1>
               <p>ทุกคนผ่านการยืนยันตัวตน ตรวจสอบผลงานจริง และพร้อมดูแลคุณตั้งแต่ค้นหาบ้านจนถึงวันโอนกรรมสิทธิ์</p>
             </div>
@@ -94,7 +94,7 @@ export function AgentsPage() {
         <div className="container">
           <div className="agents-why-grid">
             <div>
-              <span className="eyebrow"><BadgeCheck size={14} /> ทำไมต้องเลือกเอเจนต์จาก LivingInsider</span>
+              <span className="eyebrow"><BadgeCheck size={14} /> ทำไมต้องเลือกเอเจนต์จาก BaanSwap</span>
               <h2>มั่นใจได้ทุกดีล เพราะเราเลือกสรรเอเจนต์อย่างดี</h2>
               <p>เราไม่เพียงแค่แสดงรายชื่อ แต่ตรวจสอบประวัติ ผลงาน และความคิดเห็นจากลูกค้าจริง เพื่อให้คุณมั่นใจว่ากำลังคุยกับมืออาชีพ</p>
               <Link to="/search" className="btn btn-primary">เริ่มค้นหาทรัพย์กับเอเจนต์ <ArrowRight size={17} /></Link>
@@ -114,7 +114,7 @@ export function AgentsPage() {
           <div className="agents-join-card">
             <div>
               <span className="eyebrow light"><Sparkles size={13} /> สำหรับตัวแทนและนายหน้า</span>
-              <h2>เป็นเอเจนต์กับ LivingInsider</h2>
+              <h2>เป็นเอเจนต์กับ BaanSwap</h2>
               <p>เข้าถึงผู้ซื้อและผู้เช่ากว่า 2.4 ล้านคนต่อเดือน ฟรีค่าสมัคร พร้อมเครื่องมือช่วยปิดการขาย</p>
             </div>
             <button type="button" className="btn btn-white btn-lg" onClick={() => showToast('ส่งคำขอสมัครเอเจนต์แล้ว ทีมงานจะติดต่อกลับภายใน 1 วันทำการ')}>สมัครเป็นเอเจนต์ <ArrowRight size={17} /></button>

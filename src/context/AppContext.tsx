@@ -42,24 +42,24 @@ const readJSON = <T,>(key: string, fallback: T): T => {
 }
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [favorites, setFavorites] = useState<string[]>(() => readJSON('li_favorites', []))
-  const [userProperties, setUserProperties] = useState<Property[]>(() => readJSON('li_user_properties', []))
-  const [user, setUser] = useState<User | null>(() => readJSON('li_user', null))
+  const [favorites, setFavorites] = useState<string[]>(() => readJSON('baanswap_favorites', []))
+  const [userProperties, setUserProperties] = useState<Property[]>(() => readJSON('baanswap_user_properties', []))
+  const [user, setUser] = useState<User | null>(() => readJSON('baanswap_user', null))
   const [loginOpen, setLoginOpen] = useState(false)
   const [toast, setToast] = useState<ToastState | null>(null)
   const toastTimer = useRef<number | null>(null)
 
   useEffect(() => {
-    localStorage.setItem('li_favorites', JSON.stringify(favorites))
+    localStorage.setItem('baanswap_favorites', JSON.stringify(favorites))
   }, [favorites])
 
   useEffect(() => {
-    localStorage.setItem('li_user_properties', JSON.stringify(userProperties))
+    localStorage.setItem('baanswap_user_properties', JSON.stringify(userProperties))
   }, [userProperties])
 
   useEffect(() => {
-    if (user) localStorage.setItem('li_user', JSON.stringify(user))
-    else localStorage.removeItem('li_user')
+    if (user) localStorage.setItem('baanswap_user', JSON.stringify(user))
+    else localStorage.removeItem('baanswap_user')
   }, [user])
 
   const showToast = useCallback((message: string, tone: ToastState['tone'] = 'success') => {
