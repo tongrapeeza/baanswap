@@ -1,5 +1,11 @@
 /* ============ RESPONSIVE ============ */
-@media (max-width: 1180px) {
+/* When text is enlarged, secondary header links collapse first so the top bar never overflows. */
+html[data-font-scale='2'] .top-actions .only-wide,
+html[data-font-scale='3'] .top-actions .only-wide {
+  display: none !important;
+}
+
+@media (max-width: 1320px) {
   .only-wide {
     display: none !important;
   }
@@ -22,6 +28,16 @@
   }
 }
 
+@media (max-width: 1100px) {
+  .main-nav {
+    display: none;
+  }
+
+  .menu-btn {
+    display: grid;
+  }
+}
+
 @media (max-width: 1140px) and (min-width: 901px) {
   .search-layout {
     grid-template-columns: 252px minmax(0, 1fr);
@@ -33,7 +49,7 @@
   }
 
   .search-grid .prop-title {
-    font-size: 14.5px;
+    font-size: calc(14.5px * var(--font-scale, 1));
   }
 
   .agent-scroller > .agent-card {
@@ -52,11 +68,11 @@
   }
 
   .hero-copy h1 {
-    font-size: 36px;
+    font-size: calc(36px * var(--font-scale, 1));
   }
 
   .hero-copy > p {
-    font-size: 13.5px;
+    font-size: calc(13.5px * var(--font-scale, 1));
   }
 
   .hero-visual {
@@ -82,7 +98,7 @@
   }
 
   .promo-care h3 {
-    font-size: 15px;
+    font-size: calc(15px * var(--font-scale, 1));
   }
 
   .project-grid {
@@ -95,7 +111,7 @@
   }
 
   .cta-copy h2 {
-    font-size: 26px;
+    font-size: calc(26px * var(--font-scale, 1));
   }
 
   .pd-layout {
@@ -108,7 +124,7 @@
   }
 
   .pd-title-row h1 {
-    font-size: 20px;
+    font-size: calc(20px * var(--font-scale, 1));
   }
 
   .pd-card {
@@ -133,11 +149,11 @@
   }
 
   .post-benefits strong {
-    font-size: 11.5px;
+    font-size: calc(11.5px * var(--font-scale, 1));
   }
 
   .exchange-hero-copy h1 {
-    font-size: 34px;
+    font-size: calc(34px * var(--font-scale, 1));
   }
 }
 
@@ -147,12 +163,12 @@
   }
 
   .section-head h2 {
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   .main-nav-link {
     padding: 8px 9px;
-    font-size: 13.5px;
+    font-size: calc(13.5px * var(--font-scale, 1));
   }
 
   .topbar-inner {
@@ -185,7 +201,7 @@
   }
 
   .project-price strong {
-    font-size: 14.5px;
+    font-size: calc(14.5px * var(--font-scale, 1));
   }
 
   .pd-gallery {
@@ -205,7 +221,7 @@
   }
 
   .exchange-hero-copy h1 {
-    font-size: 31px;
+    font-size: calc(31px * var(--font-scale, 1));
   }
 
   .exchange-visual {
@@ -272,7 +288,7 @@
   .btn-post {
     height: 36px;
     padding: 0 12px;
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--font-scale, 1));
   }
 
   .search-strip-inner {
@@ -295,7 +311,7 @@
   .adv-link {
     order: 2;
     margin-left: auto;
-    font-size: 12px;
+    font-size: calc(12px * var(--font-scale, 1));
   }
 
   /* hero */
@@ -335,7 +351,7 @@
   }
 
   .section-head h2 {
-    font-size: 23px;
+    font-size: calc(23px * var(--font-scale, 1));
   }
 
   .property-grid.cols-3 {
@@ -581,7 +597,7 @@
   }
 
   .news-featured-copy h2 {
-    font-size: 21px;
+    font-size: calc(21px * var(--font-scale, 1));
   }
 }
 
@@ -653,11 +669,11 @@
   }
 
   .agents-hero-stats strong {
-    font-size: 16px;
+    font-size: calc(16px * var(--font-scale, 1));
   }
 
   .agents-hero-stats span {
-    font-size: 9.5px;
+    font-size: calc(9.5px * var(--font-scale, 1));
     white-space: normal;
     text-align: center;
   }
@@ -672,6 +688,14 @@
 }
 
 @media (max-width: 700px) {
+  .top-actions > .font-size-control {
+    display: none;
+  }
+
+  .drawer-font-row {
+    display: flex;
+  }
+
   .hero-main {
     min-height: 428px;
   }
@@ -683,7 +707,7 @@
   }
 
   .hero-copy h1 {
-    font-size: 34px;
+    font-size: calc(34px * var(--font-scale, 1));
     color: #fff;
     text-shadow: 0 2px 14px rgba(0, 0, 0, 0.2);
   }
@@ -704,7 +728,7 @@
 
   .hero-copy > p {
     color: rgba(255, 255, 255, 0.84);
-    font-size: 13.5px;
+    font-size: calc(13.5px * var(--font-scale, 1));
     text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
   }
 
@@ -758,11 +782,11 @@
   }
 
   .promo-care h3 {
-    font-size: 17px;
+    font-size: calc(17px * var(--font-scale, 1));
   }
 
   .promo-care p {
-    font-size: 11.5px;
+    font-size: calc(11.5px * var(--font-scale, 1));
   }
 
   .promo-care-copy {
@@ -790,11 +814,11 @@
   }
 
   .section-head h2 {
-    font-size: 22px;
+    font-size: calc(22px * var(--font-scale, 1));
   }
 
   .section-head p {
-    font-size: 13px;
+    font-size: calc(13px * var(--font-scale, 1));
   }
 
   .see-all {
@@ -826,11 +850,11 @@
   }
 
   .cta-copy h2 {
-    font-size: 22px;
+    font-size: calc(22px * var(--font-scale, 1));
   }
 
   .cta-copy p {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--font-scale, 1));
   }
 
   .cta-art > img {
@@ -842,11 +866,11 @@
   }
 
   .cta-stat strong {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--font-scale, 1));
   }
 
   .cta-stat small {
-    font-size: 9px;
+    font-size: calc(9px * var(--font-scale, 1));
   }
 
   .blog-section {
@@ -881,7 +905,7 @@
   }
 
   .pd-gallery-overlay {
-    font-size: 10.5px;
+    font-size: calc(10.5px * var(--font-scale, 1));
     gap: 4px;
   }
 
@@ -889,7 +913,7 @@
     left: 10px;
     bottom: 10px;
     height: 28px;
-    font-size: 11px;
+    font-size: calc(11px * var(--font-scale, 1));
   }
 
   .pd-card {
@@ -902,15 +926,15 @@
   }
 
   .pd-title-row h1 {
-    font-size: 19px;
+    font-size: calc(19px * var(--font-scale, 1));
   }
 
   .pd-address {
-    font-size: 12px;
+    font-size: calc(12px * var(--font-scale, 1));
   }
 
   .pd-price {
-    font-size: 27px;
+    font-size: calc(27px * var(--font-scale, 1));
   }
 
   .pd-price-row {
@@ -954,7 +978,7 @@
 
   .pd-amenities > div {
     padding: 8px 9px;
-    font-size: 12px;
+    font-size: calc(12px * var(--font-scale, 1));
   }
 
   .pd-near-tabs {
@@ -985,7 +1009,7 @@
   }
 
   .pd-map-foot > span {
-    font-size: 10px;
+    font-size: calc(10px * var(--font-scale, 1));
   }
 
   .calc-grid {
@@ -1003,7 +1027,7 @@
 
   /* post */
   .post-hero h1 {
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   .post-stepper {
@@ -1021,7 +1045,7 @@
   }
 
   .post-card-head h2 {
-    font-size: 16px;
+    font-size: calc(16px * var(--font-scale, 1));
   }
 
   .purpose-cards {
@@ -1033,7 +1057,7 @@
   }
 
   .purpose-card small {
-    font-size: 10.5px;
+    font-size: calc(10.5px * var(--font-scale, 1));
   }
 
   .type-cards {
@@ -1070,7 +1094,7 @@
   }
 
   .post-success-card h1 {
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   /* exchange */
@@ -1079,11 +1103,11 @@
   }
 
   .exchange-step h3 {
-    font-size: 14px;
+    font-size: calc(14px * var(--font-scale, 1));
   }
 
   .exchange-step p {
-    font-size: 11.5px;
+    font-size: calc(11.5px * var(--font-scale, 1));
   }
 
   .exchange-calc-info {
@@ -1099,7 +1123,7 @@
   }
 
   .exchange-cta-card h2 {
-    font-size: 21px;
+    font-size: calc(21px * var(--font-scale, 1));
   }
 }
 
@@ -1114,7 +1138,7 @@
 
   .pd-mobile-bar .btn-primary {
     padding: 0 10px;
-    font-size: 12px;
+    font-size: calc(12px * var(--font-scale, 1));
   }
 
   .pd-mobile-bar .btn-primary svg {
@@ -1145,7 +1169,7 @@
   }
 
   .news-featured-copy h2 {
-    font-size: 19px;
+    font-size: calc(19px * var(--font-scale, 1));
   }
 
   .newsletter-copy {
@@ -1187,7 +1211,7 @@
   }
 
   .article-modal-body h2 {
-    font-size: 20px;
+    font-size: calc(20px * var(--font-scale, 1));
   }
 
   .article-modal-foot .btn {
@@ -1210,11 +1234,11 @@
   }
 
   .notfound-code {
-    font-size: 88px;
+    font-size: calc(88px * var(--font-scale, 1));
   }
 
   .notfound-page h1 {
-    font-size: 22px;
+    font-size: calc(22px * var(--font-scale, 1));
   }
 }
 
@@ -1230,11 +1254,11 @@
   }
 
   .brand-name {
-    font-size: 20px;
+    font-size: calc(20px * var(--font-scale, 1));
   }
 
   .brand-tag {
-    font-size: 8.5px;
+    font-size: calc(8.5px * var(--font-scale, 1));
   }
 
   .topbar-inner {
@@ -1293,7 +1317,7 @@
     flex: 1;
     justify-content: center;
     padding: 0 8px;
-    font-size: 13px;
+    font-size: calc(13px * var(--font-scale, 1));
   }
 
   .header-search {
@@ -1320,11 +1344,11 @@
   }
 
   .hero-copy h1 {
-    font-size: 30px;
+    font-size: calc(30px * var(--font-scale, 1));
   }
 
   .hero-copy > p {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--font-scale, 1));
   }
 
   .hero-actions {
@@ -1336,7 +1360,7 @@
   .hero-btn-ghost {
     height: 44px;
     padding: 0 16px;
-    font-size: 13px;
+    font-size: calc(13px * var(--font-scale, 1));
   }
 
   .hero-stats {
@@ -1345,11 +1369,11 @@
   }
 
   .hero-stats strong {
-    font-size: 15px;
+    font-size: calc(15px * var(--font-scale, 1));
   }
 
   .hero-stats span:not(.hero-stat-divider) {
-    font-size: 9.5px;
+    font-size: calc(9.5px * var(--font-scale, 1));
   }
 
   .quick-cats {
@@ -1368,11 +1392,11 @@
   }
 
   .quick-cat-text strong {
-    font-size: 12px;
+    font-size: calc(12px * var(--font-scale, 1));
   }
 
   .quick-cat-text small {
-    font-size: 9px;
+    font-size: calc(9px * var(--font-scale, 1));
   }
 
   .section {
@@ -1380,7 +1404,7 @@
   }
 
   .section-head h2 {
-    font-size: 21px;
+    font-size: calc(21px * var(--font-scale, 1));
   }
 
   .property-grid.cols-3,
@@ -1402,7 +1426,7 @@
   }
 
   .project-price strong {
-    font-size: 17px;
+    font-size: calc(17px * var(--font-scale, 1));
   }
 
   .blog-grid {
@@ -1429,7 +1453,7 @@
   }
 
   .search-hero h1 {
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   .search-bar-card {
@@ -1468,7 +1492,7 @@
   }
 
   .results-head h2 {
-    font-size: 18px;
+    font-size: calc(18px * var(--font-scale, 1));
   }
 
   .results-tools {
@@ -1496,7 +1520,7 @@
 
   .pd-breadcrumb {
     margin-bottom: 10px;
-    font-size: 11px;
+    font-size: calc(11px * var(--font-scale, 1));
   }
 
   .pd-summary-top {
@@ -1516,22 +1540,22 @@
   }
 
   .pd-title-row h1 {
-    font-size: 18px;
+    font-size: calc(18px * var(--font-scale, 1));
   }
 
   .pd-price {
-    font-size: 25px;
+    font-size: calc(25px * var(--font-scale, 1));
   }
 
   .pd-posted-box {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 4px 10px;
-    font-size: 10.5px;
+    font-size: calc(10.5px * var(--font-scale, 1));
   }
 
   .pd-card-title {
-    font-size: 16px;
+    font-size: calc(16px * var(--font-scale, 1));
   }
 
   .pd-keyinfo {
@@ -1594,7 +1618,7 @@
   }
 
   .pd-mobile-price strong {
-    font-size: 15px;
+    font-size: calc(15px * var(--font-scale, 1));
   }
 
   .pd-mobile-bar {
@@ -1646,17 +1670,17 @@
   }
 
   .post-hero h1 {
-    font-size: 22px;
+    font-size: calc(22px * var(--font-scale, 1));
   }
 
   .post-hero-row > div:first-child > p {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--font-scale, 1));
   }
 
   .post-hero-badges span {
     height: 30px;
     padding: 0 9px;
-    font-size: 10.5px;
+    font-size: calc(10.5px * var(--font-scale, 1));
   }
 
   .post-container {
@@ -1687,7 +1711,7 @@
   }
 
   .purpose-card strong {
-    font-size: 14px;
+    font-size: calc(14px * var(--font-scale, 1));
     align-self: end;
   }
 
@@ -1712,7 +1736,7 @@
 
   .type-card {
     height: 78px;
-    font-size: 11.5px;
+    font-size: calc(11.5px * var(--font-scale, 1));
   }
 
   .form-grid,
@@ -1731,7 +1755,7 @@
   }
 
   .post-info-box {
-    font-size: 11px;
+    font-size: calc(11px * var(--font-scale, 1));
   }
 
   .upload-zone {
@@ -1754,7 +1778,7 @@
     flex: 1;
     min-width: 0;
     padding: 0 10px;
-    font-size: 13px;
+    font-size: calc(13px * var(--font-scale, 1));
   }
 
   .post-success-page {
@@ -1767,11 +1791,11 @@
 
   /* exchange */
   .exchange-hero-copy h1 {
-    font-size: 27px;
+    font-size: calc(27px * var(--font-scale, 1));
   }
 
   .exchange-hero-copy > p {
-    font-size: 13px;
+    font-size: calc(13px * var(--font-scale, 1));
   }
 
   .exchange-hero-actions .btn {
@@ -1819,7 +1843,7 @@
   .exchange-step-num {
     top: 10px;
     right: 13px;
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   .exchange-visual {
@@ -1848,15 +1872,15 @@
   }
 
   .swap-card strong {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--font-scale, 1));
   }
 
   .swap-card span {
-    font-size: 10px;
+    font-size: calc(10px * var(--font-scale, 1));
   }
 
   .swap-card b {
-    font-size: 15px;
+    font-size: calc(15px * var(--font-scale, 1));
   }
 
   .swap-arrow {
@@ -1870,13 +1894,13 @@
   .swap-diff-pill {
     left: 3%;
     padding: 7px 10px;
-    font-size: 10px;
+    font-size: calc(10px * var(--font-scale, 1));
   }
 
   .swap-match-pill {
     top: 6px;
     left: 2px;
-    font-size: 9.5px;
+    font-size: calc(9.5px * var(--font-scale, 1));
     padding: 6px 9px;
   }
 
@@ -1885,7 +1909,7 @@
   }
 
   .exchange-calc-info h2 {
-    font-size: 21px;
+    font-size: calc(21px * var(--font-scale, 1));
   }
 
   .exchange-cta-actions {
@@ -1898,7 +1922,7 @@
 
   /* agents */
   .listing-hero h1 {
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   .agents-hero-stats {
@@ -1926,7 +1950,7 @@
   }
 
   .agents-why-grid h2 {
-    font-size: 22px;
+    font-size: calc(22px * var(--font-scale, 1));
   }
 
   .agents-why-cards {
@@ -1938,7 +1962,7 @@
   }
 
   .agents-join-card h2 {
-    font-size: 21px;
+    font-size: calc(21px * var(--font-scale, 1));
   }
 
   .agents-join-card .btn {
@@ -1957,7 +1981,7 @@
   }
 
   .favorites-head h1 {
-    font-size: 24px;
+    font-size: calc(24px * var(--font-scale, 1));
   }
 
   .favorites-empty {
@@ -1984,7 +2008,7 @@
 
 @media (max-width: 420px) {
   .hero-copy h1 {
-    font-size: 27px;
+    font-size: calc(27px * var(--font-scale, 1));
   }
 
   .hero-stats {
@@ -1997,7 +2021,7 @@
   }
 
   .promo-care h3 {
-    font-size: 15.5px;
+    font-size: calc(15.5px * var(--font-scale, 1));
   }
 
   .promo-care-art {
@@ -2009,11 +2033,11 @@
   }
 
   .pd-mobile-price strong {
-    font-size: 14px;
+    font-size: calc(14px * var(--font-scale, 1));
   }
 
   .pd-mobile-bar .btn-primary {
-    font-size: 11.5px;
+    font-size: calc(11.5px * var(--font-scale, 1));
     padding: 0 8px;
   }
 

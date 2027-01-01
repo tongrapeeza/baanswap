@@ -1,7 +1,11 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { AGENTS, PROPERTIES } from '../data'
 import type { Agent, Property } from '../data'
+
+export const FONT_SCALES = [0.9, 1, 1.1, 1.2] as const
+const FONT_SCALE_KEY = 'baanswap_font_scale'
+const DEFAULT_FONT_SCALE_INDEX = 1
 
 interface User {
   name: string
@@ -28,6 +32,11 @@ interface AppContextValue {
   getAgent: (id: string) => Agent
   toast: ToastState | null
   showToast: (message: string, tone?: ToastState['tone']) => void
+  fontScalePercent: number
+  canDecreaseFont: boolean
+  canIncreaseFont: boolean
+  decreaseFontSize: () => void
+  increaseFontSize: () => void
 }
 
 const AppContext = createContext<AppContextValue | null>(null)
@@ -41,13 +50,37 @@ const readJSON = <T,>(key: string, fallback: T): T => {
   }
 }
 
+const readFontScaleIndex = () => {
+  try {
+    const saved = Number(localStorage.getItem(FONT_SCALE_KEY))
+    const index = FONT_SCALES.findIndex((value) => Math.abs(value - saved) < 0.001)
+    return index >= 0 ? index : DEFAULT_FONT_SCALE_INDEX
+  } catch {
+    return DEFAULT_FONT_SCALE_INDEX
+  }
+}
+
 export function AppProvider({ children }: { children: ReactNode }) {
   const [favorites, setFavorites] = useState<string[]>(() => readJSON('baanswap_favorites', []))
   const [userProperties, setUserProperties] = useState<Property[]>(() => readJSON('baanswap_user_properties', []))
   const [user, setUser] = useState<User | null>(() => readJSON('baanswap_user', null))
   const [loginOpen, setLoginOpen] = useState(false)
   const [toast, setToast] = useState<ToastState | null>(null)
+  const [fontScaleIndex, setFontScaleIndex] = useState(readFontScaleIndex)
   const toastTimer = useRef<number | null>(null)
+
+  const fontScale = FONT_SCALES[fontScaleIndex]
+
+  useLayoutEffect(() => {
+    const root = document.documentElement
+    root.style.setProperty('--font-scale', String(fontScale))
+    root.dataset.fontScale = String(fontScaleIndex)
+    try {
+      localStorage.setItem(FONT_SCALE_KEY, String(fontScale))
+    } catch {
+      /* storage may be unavailable in private mode */
+    }
+  }, [fontScale, fontScaleIndex])
 
   useEffect(() => {
     localStorage.setItem('baanswap_favorites', JSON.stringify(favorites))
@@ -99,6 +132,16 @@ export function AppProvider({ children }: { children: ReactNode }) {
     return AGENTS.find((a) => a.id === id) ?? AGENTS[AGENTS.length - 1]
   }, [])
 
+  const increaseFontSize = useCallback(() => {
+    if (fontScaleIndex >= FONT_SCALES.length - 1) return
+    setFontScaleIndex(fontScaleIndex + 1)
+  }, [fontScaleIndex])
+
+  const decreaseFontSize = useCallback(() => {
+    if (fontScaleIndex <= 0) return
+    setFontScaleIndex(fontScaleIndex - 1)
+  }, [fontScaleIndex])
+
   const value = useMemo<AppContextValue>(() => ({
     properties,
     favorites,
@@ -113,7 +156,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     getAgent,
     toast,
     showToast,
-  }), [properties, favorites, toggleFavorite, isFavorite, user, login, logout, loginOpen, addProperty, getAgent, toast, showToast])
+    fontScalePercent: Math.round(fontScale * 100),
+    canDecreaseFont: fontScaleIndex > 0,
+    canIncreaseFont: fontScaleIndex < FONT_SCALES.length - 1,
+    decreaseFontSize,
+    increaseFontSize,
+  }), [properties, favorites, toggleFavorite, isFavorite, user, login, logout, loginOpen, addProperty, getAgent, toast, showToast, fontScale, fontScaleIndex, decreaseFontSize, increaseFontSize])
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>
 }

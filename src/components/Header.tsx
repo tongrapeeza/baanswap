@@ -34,6 +34,35 @@ const SEARCH_TABS: Array<{ key: Purpose; label: string; icon: typeof Home }> = [
   { key: 'exchange', label: 'แลกเปลี่ยน', icon: ArrowLeftRight },
 ]
 
+function FontSizeControls() {
+  const { fontScalePercent, canDecreaseFont, canIncreaseFont, decreaseFontSize, increaseFontSize } = useApp()
+  return (
+    <div className="font-size-control" role="group" aria-label="ปรับขนาดตัวหนังสือ">
+      <button
+        type="button"
+        className="font-size-btn"
+        onClick={decreaseFontSize}
+        disabled={!canDecreaseFont}
+        aria-label="ลดขนาดตัวหนังสือ"
+        title="ลดขนาดตัวหนังสือ"
+      >
+        A−
+      </button>
+      <span className="font-size-value" aria-live="polite" title="ขนาดตัวหนังสือปัจจุบัน">{fontScalePercent}%</span>
+      <button
+        type="button"
+        className="font-size-btn"
+        onClick={increaseFontSize}
+        disabled={!canIncreaseFont}
+        aria-label="เพิ่มขนาดตัวหนังสือ"
+        title="เพิ่มขนาดตัวหนังสือ"
+      >
+        A+
+      </button>
+    </div>
+  )
+}
+
 export function Header() {
   const location = useLocation()
   const navigate = useNavigate()
@@ -119,6 +148,7 @@ export function Header() {
                   <span>เข้าสู่ระบบ</span>
                 </button>
               )}
+              <FontSizeControls />
               <Link to="/post" className="btn-post">
                 <Plus size={16} strokeWidth={2.6} />
                 <span>ลงประกาศฟรี</span>
@@ -178,6 +208,13 @@ export function Header() {
           <div className="drawer-head">
             <Logo />
             <button className="icon-btn" onClick={() => setMenuOpen(false)} aria-label="ปิดเมนู"><X size={22} /></button>
+          </div>
+          <div className="drawer-font-row">
+            <div className="drawer-font-label">
+              <strong>ขนาดตัวหนังสือ</strong>
+              <span>ปรับให้อ่านง่ายขึ้น</span>
+            </div>
+            <FontSizeControls />
           </div>
           <div className="drawer-section">
             <div className="drawer-title">ค้นหาอสังหาริมทรัพย์</div>
