@@ -129,7 +129,7 @@ export function HomePage() {
             <aside className="hero-side" aria-label="โปรโมชั่น">
               <div className="promo-privilege">
                 <div className="promo-privilege-top">
-                  <span className="promo-brand"><span className="promo-brand-mark">B</span> BaanSwap</span>
+                  <span className="promo-brand"><span className="promo-brand-mark">T</span> ThaiHome</span>
                   <span className="promo-tier">MEMBER</span>
                 </div>
                 <div className="promo-chip" />
@@ -199,7 +199,7 @@ export function HomePage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <span className="eyebrow"><BadgeCheck size={14} /> BaanSwap Agent</span>
+              <span className="eyebrow"><BadgeCheck size={14} /> ThaiHome Agent</span>
               <h2>เอเจนต์มืออาชีพที่พร้อมดูแลคุณ</h2>
               <p>ทุกคนผ่านการยืนยันตัวตน มีประสบการณ์ในพื้นที่ และมีผลงานที่ลูกค้ายืนยัน</p>
             </div>
@@ -327,7 +327,7 @@ export function HomePage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <span className="eyebrow"><Newspaper size={14} /> BaanSwap Knowledge</span>
+              <span className="eyebrow"><Newspaper size={14} /> ThaiHome Knowledge</span>
               <h2>เรื่องน่ารู้ก่อนซื้อ ขาย และเช่าบ้าน</h2>
               <p>บทความและคู่มือจากผู้เชี่ยวชาญ ช่วยให้ทุกการตัดสินใจเรื่องบ้านของคุณง่ายขึ้น</p>
             </div>

@@ -306,7 +306,7 @@ export const AGENTS: Agent[] = [
   {
     id: 'me',
     name: 'คุณสมชาย ใจดี',
-    company: 'สมาชิก BaanSwap',
+    company: 'สมาชิก ThaiHome',
     avatar: 'img/agents/a10.jpg',
     rating: 5,
     reviews: 0,
@@ -314,7 +314,7 @@ export const AGENTS: Agent[] = [
     responseTime: 'ภายใน 1 ชั่วโมง',
     specialties: ['เจ้าของประกาศ'],
     verified: true,
-    about: 'เจ้าของประกาศที่ลงประกาศด้วยตนเองผ่าน BaanSwap',
+    about: 'เจ้าของประกาศที่ลงประกาศด้วยตนเองผ่าน ThaiHome',
     phoneDisplay: '081-234-5678',
     phone: '081-234-5678',
     line: '@somchai',
@@ -1457,7 +1457,7 @@ export const POSTS: Post[] = [
     image: 'img/blog/b01.jpg',
     date: '28 ธ.ค. 2026',
     readTime: '6 นาที',
-    author: 'ทีม BaanSwap',
+    author: 'ทีม ThaiHome',
   },
   {
     id: '2',
@@ -1487,7 +1487,7 @@ export const POSTS: Post[] = [
     image: 'img/blog/b04.jpg',
     date: '14 ธ.ค. 2026',
     readTime: '7 นาที',
-    author: 'ทีม BaanSwap',
+    author: 'ทีม ThaiHome',
   },
   {
     id: '5',

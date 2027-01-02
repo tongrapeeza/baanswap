@@ -281,7 +281,7 @@ export function PostPropertyPage() {
       isLand ? `เนื้อที่ ${areaNum.toLocaleString()} ตร.ม.` : `พื้นที่ใช้สอย ${areaNum.toLocaleString()} ตร.ม.`,
       bts ? `เดินทางสะดวก ใกล้ ${bts}` : `ทำเลดีใน${district}`,
       purpose === 'exchange' ? 'พร้อมแลกเปลี่ยนและเจรจาส่วนต่าง' : purpose === 'rent' ? 'พร้อมเข้าอยู่ สัญญาเช่ามาตรฐาน' : 'ราคาเจ้าของประกาศโดยตรง',
-      `ติดต่อเจ้าของประกาศได้โดยตรงผ่าน BaanSwap`,
+      `ติดต่อเจ้าของประกาศได้โดยตรงผ่าน ThaiHome`,
     ]
     return {
       id,
@@ -690,7 +690,7 @@ export function PostPropertyPage() {
                   <label className={cls('consent-row', errors.consent && 'has-error')}>
                     <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} />
                     <span className="check-box" />
-                    <span>ข้าพเจ้ายินยอมให้เผยแพร่ประกาศและข้อมูลติดต่อข้างต้นบน BaanSwap และยอมรับ <a href="#terms" onClick={(e) => e.preventDefault()}>ข้อกำหนดการใช้งาน</a> รวมถึงนโยบายความเป็นส่วนตัว</span>
+                    <span>ข้าพเจ้ายินยอมให้เผยแพร่ประกาศและข้อมูลติดต่อข้างต้นบน ThaiHome และยอมรับ <a href="#terms" onClick={(e) => e.preventDefault()}>ข้อกำหนดการใช้งาน</a> รวมถึงนโยบายความเป็นส่วนตัว</span>
                   </label>
                   {errors.consent && <small className="field-error">{errors.consent}</small>}
                 </div>
@@ -745,7 +745,7 @@ export function PostPropertyPage() {
                   <div className="post-info-box green">
                     <ShieldCheck size={18} />
                     <div>
-                      <strong>ประกาศของคุณปลอดภัยกับ BaanSwap</strong>
+                      <strong>ประกาศของคุณปลอดภัยกับ ThaiHome</strong>
                       <span>เราไม่เปิดเผยข้อมูลส่วนตัวของคุณแก่บุคคลภายนอก และทีมงานจะตรวจสอบประกาศก่อนเผยแพร่อย่างเป็นทางการภายใน 24 ชั่วโมง</span>
                     </div>
                   </div>

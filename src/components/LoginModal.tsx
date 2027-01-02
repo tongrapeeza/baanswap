@@ -40,7 +40,7 @@ export function LoginModal() {
       setLoading(false)
       const displayName = mode === 'register'
         ? name.trim()
-        : identity.includes('@') ? identity.split('@')[0] : 'สมาชิก BaanSwap'
+        : identity.includes('@') ? identity.split('@')[0] : 'สมาชิก ThaiHome'
       login({ name: displayName, email: identity.includes('@') ? identity.trim() : `${identity.trim()}@member.co.th` })
       setPassword('')
     }, 650)
@@ -53,7 +53,7 @@ export function LoginModal() {
         <button className="modal-close" onClick={() => setLoginOpen(false)} aria-label="ปิด"><X size={20} /></button>
         <div className="login-visual">
           <div className="login-visual-inner">
-            <span className="login-kicker">BaanSwap Member</span>
+            <span className="login-kicker">ThaiHome Member</span>
             <h3>บ้านในฝัน<br />อยู่ใกล้แค่คลิกเดียว</h3>
             <p>บันทึกประกาศที่ชอบ แจ้งเตือนเมื่อมีบ้านใหม่ถูกใจ และติดตามดีลจากเอเจนต์ของคุณได้ในที่เดียว</p>
             <ul>

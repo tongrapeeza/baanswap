@@ -56,9 +56,9 @@ function FloatingHelp() {
     <button
       type="button"
       className="floating-help"
-      onClick={() => showToast('ทีมงานพร้อมช่วยเหลือคุณที่ LINE @baanswap หรือโทร 02-123-4567', 'info')}
+      onClick={() => showToast('ทีมงานพร้อมช่วยเหลือคุณที่ LINE @thaihome หรือโทร 02-123-4567', 'info')}
       aria-label="ติดต่อสอบถามเจ้าหน้าที่"
-      title="สอบถามเจ้าหน้าที่ BaanSwap"
+      title="สอบถามเจ้าหน้าที่ ThaiHome"
     >
       <span className="floating-help-icon"><MessageCircle size={21} /></span>
       <span className="floating-help-dot" />

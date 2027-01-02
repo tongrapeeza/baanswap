@@ -87,7 +87,7 @@ export function NewsPage() {
           </nav>
           <div className="listing-hero-row">
             <div>
-              <span className="eyebrow"><Newspaper size={14} /> BaanSwap Knowledge</span>
+              <span className="eyebrow"><Newspaper size={14} /> ThaiHome Knowledge</span>
               <h1>เรื่องน่ารู้เรื่องบ้าน<br />จากผู้เชี่ยวชาญตัวจริง</h1>
               <p>คู่มือการซื้อ ขาย เช่า และลงทุนอสังหาริมทรัพย์ ที่อ่านง่าย นำไปใช้ได้จริง อัปเดตทุกสัปดาห์</p>
             </div>

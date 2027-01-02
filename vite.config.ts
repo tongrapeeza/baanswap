@@ -1,13 +1,13 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Project site URL: https://tongrapeeza.github.io/baanswap/
+// Project site URL: https://tongrapeeza.github.io/thaihome/
 // Local dev stays at http://localhost:5173/
 // Override with BASE_PATH=/ for a root/custom domain deployment.
 export default defineConfig(({ command, isPreview }) => ({
   base:
     command === 'build' || isPreview
-      ? process.env.BASE_PATH || '/baanswap/'
+      ? process.env.BASE_PATH || '/thaihome/'
       : '/',
   plugins: [react()],
   server: {

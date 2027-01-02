@@ -4,7 +4,7 @@ import { AGENTS, PROPERTIES } from '../data'
 import type { Agent, Property } from '../data'
 
 export const FONT_SCALES = [0.9, 1, 1.1, 1.2] as const
-const FONT_SCALE_KEY = 'baanswap_font_scale'
+const FONT_SCALE_KEY = 'thaihome_font_scale'
 const DEFAULT_FONT_SCALE_INDEX = 1
 
 interface User {
@@ -61,9 +61,9 @@ const readFontScaleIndex = () => {
 }
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [favorites, setFavorites] = useState<string[]>(() => readJSON('baanswap_favorites', []))
-  const [userProperties, setUserProperties] = useState<Property[]>(() => readJSON('baanswap_user_properties', []))
-  const [user, setUser] = useState<User | null>(() => readJSON('baanswap_user', null))
+  const [favorites, setFavorites] = useState<string[]>(() => readJSON('thaihome_favorites', []))
+  const [userProperties, setUserProperties] = useState<Property[]>(() => readJSON('thaihome_user_properties', []))
+  const [user, setUser] = useState<User | null>(() => readJSON('thaihome_user', null))
   const [loginOpen, setLoginOpen] = useState(false)
   const [toast, setToast] = useState<ToastState | null>(null)
   const [fontScaleIndex, setFontScaleIndex] = useState(readFontScaleIndex)
@@ -83,16 +83,16 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [fontScale, fontScaleIndex])
 
   useEffect(() => {
-    localStorage.setItem('baanswap_favorites', JSON.stringify(favorites))
+    localStorage.setItem('thaihome_favorites', JSON.stringify(favorites))
   }, [favorites])
 
   useEffect(() => {
-    localStorage.setItem('baanswap_user_properties', JSON.stringify(userProperties))
+    localStorage.setItem('thaihome_user_properties', JSON.stringify(userProperties))
   }, [userProperties])
 
   useEffect(() => {
-    if (user) localStorage.setItem('baanswap_user', JSON.stringify(user))
-    else localStorage.removeItem('baanswap_user')
+    if (user) localStorage.setItem('thaihome_user', JSON.stringify(user))
+    else localStorage.removeItem('thaihome_user')
   }, [user])
 
   const showToast = useCallback((message: string, tone: ToastState['tone'] = 'success') => {
